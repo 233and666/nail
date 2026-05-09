@@ -214,7 +214,7 @@ onMounted(() => {
         <div v-if="productList.length > 0" class="product-grid">
           <div v-for="product in productList" :key="product.id" class="product-card" @click="viewProductDetail(product.id)">
             <div class="product-image">
-              <img v-if="product.image" :src="'http://localhost:8080' + product.image" :alt="product.title" />
+              <img v-if="product.image" :src="'http://localhost:8080/' + product.image" :alt="product.title" />
               <div v-else class="no-image">无图片</div>
             </div>
             <div class="product-info">

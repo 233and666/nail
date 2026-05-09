@@ -81,7 +81,7 @@ onMounted(() => {
       <div v-if="favorites.length > 0" class="favorite-items">
         <div v-for="item in favorites" :key="item.id" class="favorite-item">
           <div class="item-image">
-            <img v-if="item.image" :src="'http://localhost:8080' + item.image" :alt="item.title" />
+            <img v-if="item.image" :src="'http://localhost:8080/' + item.image" :alt="item.title" />
             <div v-else class="no-image">无图片</div>
           </div>
           <div class="item-info">

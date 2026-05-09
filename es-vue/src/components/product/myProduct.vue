@@ -317,7 +317,7 @@ onMounted(() => {
         <el-table-column label="商品图片" width="100">
           <template #default="scope">
             <div class="product-image">
-              <img v-if="scope.row.image" :src="'http://localhost:8080'+scope.row.image" :alt="scope.row.title" />
+              <img v-if="scope.row.image" :src="'http://localhost:8080/'+scope.row.image" :alt="scope.row.title" />
               <div v-else class="no-image">无图片</div>
             </div>
           </template>

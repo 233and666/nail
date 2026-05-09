@@ -8,6 +8,8 @@ import { api } from '../../api/index.js'
 const router = useRouter()
 const route = useRoute()
 
+const  A= ref('/uploads/image/1778226940580_QQ图片20251010145445.jpg')
+
 // 商品详情数据
 const product = ref(null)
 // 加载状态
@@ -128,7 +130,7 @@ onMounted(() => {
       <div v-if="product" class="product-info">
         <!-- 商品图片 -->
         <div class="product-image">
-          <img v-if="product.image" :src="'http://localhost:8080' + product.image" :alt="product.title" />
+          <img v-if="product.image" :src="'http://localhost:8080/' + product.image" :alt="product.title" />
           <div v-else class="no-image">无图片</div>
         </div>
 
