@@ -3,7 +3,7 @@
 </script>
 
 <template>
-aaaaaaaaaaaaaaaaaaaaaaaa111111111111
+aaaaaaaaaaaaaaaaaaaa
 </template>
 
 <style scoped>
